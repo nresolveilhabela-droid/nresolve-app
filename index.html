@@ -1,4 +1,6 @@
-<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><!-- N Resolve V1.0.90 - correção do salvar cadastro de acesso -->
+<!doctype html><html lang="pt-BR"><head>
+<!-- NR RESOLVE: documentos novos devem herdar automaticamente o codigo_cliente (CLI-xxxx) do cliente; vínculos priorizam codigo_cliente. -->
+<!-- Correção vínculo mensal: o termo real da titular 1005 é TER-800000, código CLI-6003. --><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><!-- N Resolve V1.0.90 - correção do salvar cadastro de acesso -->
 <title>N Resolve - Sistema Online V304 CRONOGRAMA SCHEMA SUPABASE</title>
 <style>
 :root{--blue:#0c4e91;--blue2:#073764;--red:#e4252e;--bg:#f2f5f8;--panel:#fff;--line:#dbe2e8;--ink:#1c2733;--muted:#6b7785;--green:#18794e;--amber:#9a6700;--shadow:0 9px 28px rgba(17,38,63,.09)}*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:var(--ink)}button,input,select,textarea{font:inherit}.hidden{display:none!important}.login{min-height:100vh;display:grid;place-items:center;background:linear-gradient(145deg,#073764,#0c4e91 70%,#e4252e);padding:20px}.loginbox{width:min(430px,100%);background:#fff;border-radius:18px;padding:28px;box-shadow:0 30px 80px #0005}.loginbox img{width:270px;max-width:100%;display:block;margin:0 auto 20px}.field{display:flex;flex-direction:column;gap:6px;margin-bottom:13px}.field label{font-size:12px;font-weight:700;text-transform:uppercase;color:#455466}.field input,.field select,.field textarea{border:1px solid var(--line);border-radius:9px;padding:10px;background:#fff;outline:none;width:100%}.field textarea{min-height:82px;resize:vertical}.field input:focus,.field select:focus,.field textarea:focus{border-color:#6ca3d6;box-shadow:0 0 0 3px #0c4e9118}.btn{border:0;border-radius:9px;padding:9px 13px;font-weight:700;cursor:pointer}.primary{background:var(--blue);color:#fff}.secondary{background:#e9f1f8;color:var(--blue2)}.danger{background:#ffebeb;color:#ad1d24}.success{background:#e8f6ef;color:var(--green)}.btn:disabled{opacity:.45;cursor:not-allowed}.app{min-height:100vh}.side{position:fixed;inset:0 auto 0 0;width:255px;background:#073764;color:#fff;padding:16px 12px;display:flex;flex-direction:column;z-index:10}.brandbox{background:#fff;border-radius:10px;padding:9px;margin-bottom:14px}.brandbox img{width:100%;display:block}.nav{overflow:auto}.nav button{width:100%;border:0;background:transparent;color:#dce9f5;text-align:left;padding:10px 12px;border-radius:8px;margin:2px 0;cursor:pointer;font-weight:700}.nav button:hover,.nav button.active{background:#0d528f;color:#fff}.sidefoot{margin-top:auto;border-top:1px solid #ffffff2b;padding:12px 8px;font-size:12px}.main{margin-left:255px}.top{height:68px;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 22px;position:sticky;top:0;z-index:5}.top h2{font-size:19px;margin:0}.actions{display:flex;gap:8px;flex-wrap:wrap}.content{padding:22px}.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:18px}.card,.panel{background:#fff;border:1px solid #e6ebef;border-radius:13px;box-shadow:var(--shadow)}.card{padding:17px}.card .n{font-size:28px;font-weight:800;color:var(--blue)}.card .l{font-size:12px;color:var(--muted);margin-top:4px}.panel{overflow:hidden}.panelhead{padding:14px 16px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:10px}.search{min-width:240px;border:1px solid var(--line);padding:9px 10px;border-radius:8px}.tablewrap{overflow:auto;max-height:calc(100vh - 205px)}table{width:100%;border-collapse:collapse;font-size:12px}th{position:sticky;top:0;background:#f7f9fb;text-align:left;padding:10px;border-bottom:1px solid var(--line);white-space:nowrap;z-index:1}td{padding:9px 10px;border-bottom:1px solid #eef1f4;vertical-align:top;max-width:300px}tr:hover td{background:#fbfdff}.mini{white-space:nowrap}.mini button{border:1px solid var(--line);background:#fff;border-radius:6px;padding:5px 7px;margin:1px;cursor:pointer}.badge{display:inline-block;border-radius:999px;padding:3px 7px;background:#eef4f9;color:var(--blue2);font-weight:700}.modal{position:fixed;inset:0;background:#0b1728a8;z-index:30;display:grid;place-items:center;padding:18px}.modalcard{width:min(980px,100%);max-height:94vh;background:#fff;border-radius:14px;overflow:auto;box-shadow:0 35px 100px #0007}.modalhead,.modalfoot{padding:15px 19px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.modalfoot{border-top:1px solid var(--line);border-bottom:0;justify-content:flex-end}.modalbody{padding:18px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:0 15px}.span2{grid-column:span 2}.close{font-size:25px;border:0;background:transparent;cursor:pointer}.notice{background:#fff8e6;color:#725400;border:1px solid #f1dfaf;padding:9px 11px;border-radius:8px;margin-bottom:12px;font-size:12px}.clientpick{display:grid;grid-template-columns:minmax(180px,.45fr) 1fr auto;gap:8px;align-items:end;margin-bottom:14px;padding:12px;background:#f5f9fc;border-radius:9px}.items{width:100%;border:1px solid var(--line);border-radius:9px;overflow:hidden;margin:8px 0}.items th{position:static}.items input{width:100%;border:0;padding:7px;background:transparent}.toast{position:fixed;right:16px;bottom:16px;background:#142231;color:#fff;padding:11px 14px;border-radius:8px;z-index:60}.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:16px}.kpi{background:#f8fafb;border:1px solid var(--line);border-radius:9px;padding:12px}.kpi b{display:block;font-size:20px;color:var(--blue)}.empty{padding:28px;text-align:center;color:var(--muted)}.printdoc{display:none}.dochead img{width:100%;max-height:72px;object-fit:contain}.doctitle{text-align:center;font-size:19pt;font-weight:bold;border-bottom:2px solid #174f86;padding:5mm 0 3mm;margin-bottom:5mm}.docmeta{display:grid;grid-template-columns:1fr 1fr;gap:2.5mm 8mm}.docrow{border-bottom:1px solid #bbb;padding:2mm 0;white-space:pre-wrap}.docrow b{display:block;font-size:8.5pt;color:#555;text-transform:uppercase}.docwide{grid-column:span 2}.money{font-size:16pt;font-weight:bold;color:#0c4e91}.sign{display:grid;grid-template-columns:1fr 1fr;gap:25mm;margin-top:22mm;text-align:center}.sign div{border-top:1px solid #444;padding-top:2mm}.docfooter{font-size:8pt;text-align:center;margin-top:9mm;color:#555}.statusbar{display:flex;gap:8px;align-items:center;font-size:12px;color:var(--muted)}
@@ -4934,16 +4936,19 @@ Ex.: Solange CLI-6002 -> titular Claudia CLI-6003.
     var titularNome=String(ctx.titularNome||ctx.cliente_nome||'').trim().toLowerCase();
 
     var termos=(typeof db!=='undefined'&&Array.isArray(db.termos_servico))?db.termos_servico:[];
+    /* Reutiliza a regra oficial já usada pelos outros cards vinculados.
+       Ela reconhece os campos legados e a vínculo real do contrato TER-800000
+       à titular Claudia (número 1005 / código CLI-6003), sem abrir termos de outros clientes. */
     var termo=termos.find(function(t){
-      var codigos=[
-        t.codigo_cliente,t.titular_codigo_cliente,t.cliente_codigo_cliente,
-        t.codigo_cliente_titular
-      ].map(norm).filter(Boolean);
+      try{
+        if(typeof nrV210RegistroDoTitular==='function' && nrV210RegistroDoTitular(t,titularNumero,'termo')) return true;
+      }catch(e){}
+      var codigos=[t.codigo_cliente,t.titular_codigo_cliente,t.cliente_codigo_cliente,t.codigo_cliente_titular]
+        .map(norm).filter(Boolean);
       if(titularCodigo && codigos.includes(titularCodigo))return true;
-
-      var nums=[t.cliente_numero,t.titular_numero,t.numero_cliente].map(x=>String(x??'').trim());
+      var nums=[t.cliente_numero,t.titular_numero,t.numero_cliente,t.cliente_titular_numero]
+        .map(x=>String(x??'').trim());
       if(titularNumero && nums.includes(titularNumero))return true;
-
       var nomes=[t.cliente,t.contratante,t.nome,t.cliente_nome]
         .map(x=>String(x??'').trim().toLowerCase()).filter(Boolean);
       return titularNome && nomes.includes(titularNome);
@@ -4995,6 +5000,7 @@ Ex.: Solange CLI-6002 -> titular Claudia CLI-6003.
 
 
 <!-- Lembrete interno N Resolve: novos documentos devem herdar automaticamente o codigo_cliente (CLI-xxxx) do cliente; vínculos devem priorizar codigo_cliente. -->
+<!-- Lembrete interno N Resolve: a busca de Meu Plano Mensal deve priorizar codigo_cliente e preservar o vínculo titular/vinculado. -->
 <!-- Lembrete interno N Resolve: novos documentos devem herdar automaticamente o codigo_cliente (CLI-xxxx) do cliente; vínculos devem priorizar codigo_cliente. -->
 <!-- Lembrete interno N Resolve: novos documentos devem herdar automaticamente o codigo_cliente (CLI-xxxx) do cliente; vínculos devem priorizar codigo_cliente. -->
 </head><body>
@@ -10580,6 +10586,69 @@ Não remover esta regra em futuras alterações do sistema.
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start,{once:true});else start();
 })();
 <\/script>
+
+<!-- Ajuste isolado: somente os três cards mensais do cliente vinculado. -->
+<style id="nr-vinculado-cards-modelo-cronograma-isolado">
+/* Não altera o grid nem os quatro cards comuns do titular. */
+.nr-client-summary.nr-linked-monthly-summary .nr-v203-mensal-label{grid-column:1/-1!important}
+.nr-client-summary.nr-linked-monthly-summary .nr-v203-mensal-label ~ button.nr-status-id-mensal{
+  grid-column:1/-1!important;position:relative!important;box-sizing:border-box!important;display:block!important;
+  width:100%!important;height:auto!important;min-height:0!important;margin:0!important;padding:20px 18px 18px 32px!important;
+  border:1px solid #dce4ed!important;border-radius:22px!important;background:#fff!important;
+  box-shadow:0 6px 20px rgba(15,23,42,.06)!important;text-align:left!important;overflow:visible!important;
+}
+.nr-client-summary.nr-linked-monthly-summary .nr-v203-mensal-label ~ button.nr-status-id-mensal::before{
+  content:""!important;display:block!important;position:absolute!important;left:16px!important;top:18px!important;bottom:18px!important;
+  width:5px!important;border-radius:6px!important;background:#28639a!important
+}
+.nr-client-summary.nr-linked-monthly-summary .nr-v203-mensal-label ~ button.nr-status-id-mensal strong{
+  display:block!important;position:static!important;width:100%!important;margin:0!important;padding:0!important;
+  color:#172033!important;font-size:clamp(20px,5vw,28px)!important;line-height:1.25!important;font-weight:800!important;text-align:left!important
+}
+.nr-client-summary.nr-linked-monthly-summary .nr-v203-mensal-label ~ button.nr-status-id-mensal .nr-status-desc{
+  display:block!important;position:static!important;margin:5px 0 0!important;color:#687384!important;
+  font-size:clamp(15px,3.8vw,20px)!important;line-height:1.35!important;font-weight:400!important;white-space:normal!important
+}
+.nr-client-summary.nr-linked-monthly-summary .nr-v203-mensal-label ~ button.nr-status-id-mensal .nr-status-count{
+  position:static!important;display:block!important;box-sizing:border-box!important;width:100%!important;height:auto!important;min-width:0!important;
+  margin:14px 0 0!important;padding:12px 14px!important;border:0!important;border-radius:999px!important;
+  background:#eaf2fb!important;color:#245f96!important;font-size:clamp(16px,4vw,22px)!important;line-height:1.25!important;
+  font-weight:800!important;text-align:left!important
+}
+.nr-client-summary.nr-linked-monthly-summary .nr-v203-mensal-label ~ button.nr-status-id-mensal.has-alert{border-color:#dce4ed!important}
+.nr-client-summary.nr-linked-monthly-summary .nr-v203-mensal-label ~ button.nr-status-id-mensal.has-alert .nr-status-count{background:#eaf2fb!important;color:#245f96!important}
+</style>
+<script id="nr-detectar-resumo-vinculado-cards">
+(function(){
+  function marcar(){
+    document.querySelectorAll('.nr-client-summary').forEach(function(box){
+      var label=box.querySelector('.nr-v203-mensal-label');
+      var texto=(label&&label.textContent||'').trim().toUpperCase();
+      box.classList.toggle('nr-linked-monthly-summary',texto.includes('VINCULADO'));
+    });
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',marcar);else marcar();
+  new MutationObserver(marcar).observe(document.documentElement,{childList:true,subtree:true,characterData:true});
+})();
+<\/script>
+
+
+
+<script id="nr-ponto-vinculado-click">
+if(typeof window.nrV206AbrirPontoVinculado!=='function'){
+ window.nrV206AbrirPontoVinculado=async function(){
+   const x=typeof nrV206ContextoVinculado==='function'?nrV206ContextoVinculado():null;
+   if(!x){if(typeof nrClienteDetalhe==='function')nrClienteDetalhe('ponto');return;}
+   if(typeof sync==='function')await sync('ponto_mensal');
+   const rows=((window.db&&db.ponto_mensal)||[]).filter(r=>typeof nrV210RegistroDoTitular==='function'?nrV210RegistroDoTitular(r,x.titularNumero,'ponto'):String(r.codigo_cliente||'')===String(x.titular?.codigo_cliente||''));
+   const escp=v=>typeof esc==='function'?esc(v):String(v??'');
+   const html=rows.length?rows.map(r=>'<div style="padding:12px;border:1px solid #dbe3eb;border-radius:12px;margin-bottom:10px"><b>'+escp(r.data||r.data_ponto||r.data_execucao||'Registro de ponto')+'</b>'+(r.hora_entrada?'<div>Entrada: '+escp(r.hora_entrada)+'</div>':'')+(r.hora_saida?'<div>Saída: '+escp(r.hora_saida)+'</div>':'')+(r.observacao?'<div>'+escp(r.observacao)+'</div>':'')+'</div>').join(''):'<div class="empty">Nenhum registro de ponto encontrado.</div>';
+   if(typeof nrV206Box==='function')nrV206Box('PONTO',html);
+ };
+}
+<\/script>
+
+<!-- LEMBRETE INTERNO N RESOLVE: documentos novos devem herdar automaticamente codigo_cliente (CLI-xxxx) do cliente; vínculos devem priorizar codigo_cliente. -->
 </body></html>`;
 
   fr.onload=()=>{
@@ -11447,29 +11516,40 @@ function nrMateriaisDoCliente(c){
 function clientDataFor(c,aOverride=null){
   if(!c)return null;
   const a=aOverride||{user:{nome:c.empresa_nome||''},client:c};
+  const planoCliente=(aOverride&&aOverride.monthlyOwner)||c;
+  /* Lembrete interno N Resolve: documentos novos devem herdar codigo_cliente (CLI-xxxx); vínculos devem priorizar codigo_cliente. */
+  const nrDocsDoTitular=!!(aOverride&&aOverride.linkedMonthlyOwner&&planoCliente&&String(planoCliente.numero||'').trim()!==String(c.numero||'').trim());
+  // No portal vinculado, reunir documentos do próprio cadastro e do titular mensal.
+  // Os índices originais do banco são preservados para que Visualizar/PDF abram o registro correto.
+  const nrRowsClienteDocumento=(tabela)=>{
+    const rows=Array.isArray(db[tabela])?db[tabela]:[];
+    const vistos=new Set();
+    return rows.map((r,i)=>({r,i})).filter(x=>{
+      const corresponde=clientRecordMatch(x.r,c)||(nrDocsDoTitular&&clientRecordMatch(x.r,planoCliente));
+      if(!corresponde||vistos.has(x.i))return false;
+      vistos.add(x.i);return true;
+    });
+  };
 
-  const orcs=(db.orcamentos||[]).map((r,i)=>({r,i})).filter(x=>clientRecordMatch(x.r,c));
+  const orcs=nrRowsClienteDocumento('orcamentos');
   const orcNums=new Set(orcs.map(x=>String(x.r.numero||'')));
 
-  const oss=(db.os||[]).map((r,i)=>({r,i}))
-    .filter(x=>clientRecordMatch(x.r,c));
+  const oss=nrRowsClienteDocumento('os');
   const osNums=new Set(oss.map(x=>String(x.r.numero||'')));
 
-  const finals=(db.finalizacoes||[]).map((r,i)=>({r,i}))
-    .filter(x=>clientRecordMatch(x.r,c));
+  const finals=nrRowsClienteDocumento('finalizacoes');
 
-  const avulsos=(db.servicos_avulsos||[]).map((r,i)=>({r,i})).filter(x=>clientRecordMatch(x.r,c));
-  const materiais=nrMateriaisDoCliente(c);
+  const avulsos=nrRowsClienteDocumento('servicos_avulsos');
+  const materiais=nrRowsClienteDocumento('materiais');
 
   const nrClienteRefs=new Set([
     ...orcs.map(x=>String(x.r.numero||'').trim()),
     ...oss.map(x=>String(x.r.numero||'').trim()),
     ...avulsos.map(x=>String(x.r.numero||'').trim())
   ].filter(Boolean));
-  const nrFinanceiroLigado=(r)=>clientRecordMatch(r,c);
-  const recibos=(db.recibos||[]).map((r,i)=>({r,i})).filter(x=>nrFinanceiroLigado(x.r));
-  const faturas=(db.faturas||[]).map((r,i)=>({r,i})).filter(x=>nrFinanceiroLigado(x.r));
-  const planoCliente=(aOverride&&aOverride.monthlyOwner)||c;
+  const nrFinanceiroLigado=(r)=>clientRecordMatch(r,c)||(nrDocsDoTitular&&clientRecordMatch(r,planoCliente));
+  const recibos=nrRowsClienteDocumento('recibos');
+  const faturas=nrRowsClienteDocumento('faturas');
   const termosProprios=(db.termos_servico||[]).map((r,i)=>({r,i})).filter(x=>clientRecordMatch(x.r,c));
   const termosPlano=(db.termos_servico||[]).map((r,i)=>({r,i})).filter(x=>nrMonthlyOwnerRecordMatch(x.r,planoCliente));
   /* V202: em acesso mensal vinculado, Termos de Serviço pertence ao TITULAR.
@@ -12272,7 +12352,7 @@ function nrOpenFotosOS(numero,podeEnviar=false){
   if(!ov){
     ov=document.createElement('div');
     ov.id='nrFotosOSOverlay';
-    ov.style.cssText='position:fixed;inset:0;z-index:99998;background:rgba(15,23,42,.58);display:flex;align-items:center;justify-content:center;padding:16px;';
+    ov.style.cssText='position:fixed;inset:0;z-index:99998;background:rgba(15,23,42,.58);display:flex;align-items:flex-start;justify-content:center;padding:168px 10px calc(env(safe-area-inset-bottom,0px) + 18px);box-sizing:border-box;overflow-y:auto;-webkit-overflow-scrolling:touch;';
     document.body.appendChild(ov);
   }
 
@@ -12615,7 +12695,7 @@ function tecnicoFinalizarVistoria(i){
   if(!ov){
     ov=document.createElement('div');
     ov.id='nrTecVistFinishOverlay';
-    ov.style.cssText='position:fixed;inset:0;z-index:99998;background:rgba(15,23,42,.58);display:flex;align-items:center;justify-content:center;padding:16px;';
+    ov.style.cssText='position:fixed;inset:0;z-index:99998;background:rgba(15,23,42,.58);display:flex;align-items:flex-start;justify-content:center;padding:168px 10px calc(env(safe-area-inset-bottom,0px) + 18px);box-sizing:border-box;overflow-y:auto;-webkit-overflow-scrolling:touch;';
     document.body.appendChild(ov);
   }
 
@@ -12752,7 +12832,7 @@ function tecnicoObservacaoVistoria(i){
   if(!ov){
     ov=document.createElement('div');
     ov.id='nrTecVistObsOverlay';
-    ov.style.cssText='position:fixed;inset:0;z-index:99998;background:rgba(15,23,42,.58);display:flex;align-items:center;justify-content:center;padding:16px;';
+    ov.style.cssText='position:fixed;inset:0;z-index:99998;background:rgba(15,23,42,.58);display:flex;align-items:flex-start;justify-content:center;padding:168px 10px calc(env(safe-area-inset-bottom,0px) + 18px);box-sizing:border-box;overflow-y:auto;-webkit-overflow-scrolling:touch;';
     document.body.appendChild(ov);
   }
 
@@ -12978,16 +13058,32 @@ function nrFotosDoRelatorio(clienteMensalNumero,data,tipo){
     String(f.tipo||'').toLowerCase()===String(tipo||'').toLowerCase()
   );
 }
-function nrFotosRelatorioHTML(fotos,rotulo){
+function nrFotosRelatorioHTML(fotos,rotulo,opcoes={}){
   const arr=Array.isArray(fotos)?fotos:[];
   if(!arr.length)return `<div style="font-size:12px;color:#667085">Nenhuma foto ${esc(rotulo.toLowerCase())} registrada.</div>`;
-  return `<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px">${arr.map((item,i)=>{
-    const src=typeof item==='string'?item:String(item?.url||item?.src||'');
-    if(!src)return '';
-    return `<div style="border:1px solid #e4e7ec;border-radius:10px;overflow:hidden;background:#fff">
-      <img src="${esc(src)}" alt="${esc(rotulo)} ${i+1}" style="display:block;width:100%;height:120px;object-fit:cover;cursor:pointer" onclick="nrAbrirFoto('${esc(src)}')">
+  const editavel=!!opcoes.editavel;
+  return `<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px">${arr.map((item,i)=>{
+    const src=typeof item==='string'?item:String(item?.url||item?.src||''); if(!src)return '';
+    const desc=String(item?.descricao||item?.observacao||'');
+    return `<div style="border:1px solid #e4e7ec;border-radius:10px;overflow:hidden;background:#fff;padding:7px;min-width:0">
+      <img src="${esc(src)}" alt="${esc(rotulo)} ${i+1}" style="display:block;width:100%;height:140px;object-fit:cover;cursor:pointer;border-radius:7px" onclick="nrAbrirFoto('${esc(src)}')">
+      ${editavel?`<label style="display:block;font-size:12px;font-weight:800;margin-top:8px;color:#344054">Descrição da foto</label><textarea data-nr-foto-rel-desc="${i}" rows="2" style="box-sizing:border-box;width:100%;font:14px Arial,sans-serif;padding:8px;border:1px solid #cfd6df;border-radius:8px;margin-top:4px" placeholder="Descreva esta foto...">${esc(desc)}</textarea><button type="button" data-nr-foto-rel-salvar="${i}" class="btn secondary" style="width:100%;margin-top:6px">💾 Salvar descrição</button><button type="button" data-nr-foto-rel-remover="${i}" class="btn secondary" style="width:100%;margin-top:6px">🗑 Remover foto</button>`:(desc?`<div style="font-size:12px;color:#667085;margin-top:6px">${esc(desc)}</div>`:'')}
     </div>`;
   }).join('')}</div>`;
+}
+async function nrSalvarDescricaoFotoRelatorio(item,descricao){
+  if(!item||typeof item!=='object')throw new Error('Registro da foto não encontrado.');
+  item.descricao=String(descricao||'').trim(); item.atualizado_em_sistema=new Date().toISOString();
+  await nrSalvarSupabaseGeral('fotos_relatorios_mensais',item); try{nrCacheWrite(db)}catch(_){} return true;
+}
+async function nrRemoverFotoRelatorioMensal(item){
+  if(!item||typeof item!=='object')throw new Error('Registro da foto não encontrado.');
+  const chave=item._uuid?{_uuid:String(item._uuid)}:item.id?{id:String(item.id)}:item.arquivo_id?{id:String(item.arquivo_id)}:null;
+  if(!chave)throw new Error('Esta foto não possui identificador para exclusão segura.');
+  if(!confirm('Remover somente esta foto?'))return false;
+  await nrExcluirSupabaseGeral('fotos_relatorios_mensais',chave);
+  const lista=db.fotos_relatorios_mensais||[]; const idx=lista.indexOf(item); if(idx>=0)lista.splice(idx,1); else {const i=lista.findIndex(f=>(item._uuid&&f._uuid===item._uuid)||(item.id&&f.id===item.id)||(item.arquivo_id&&f.arquivo_id===item.arquivo_id));if(i>=0)lista.splice(i,1)}
+  try{nrCacheWrite(db)}catch(_){} return true;
 }
 function nrCompressReportPhoto(file){
   return new Promise((resolve,reject)=>{
@@ -13071,11 +13167,11 @@ function nrOpenRelatorioMensal(clienteMensalNumero,data){
   if(!ov){
     ov=document.createElement('div');
     ov.id='nrRelatorioMensalOverlay';
-    ov.style.cssText='position:fixed;inset:0;z-index:99998;background:rgba(15,23,42,.58);display:flex;align-items:center;justify-content:center;padding:16px;';
+    ov.style.cssText='position:fixed;inset:0;z-index:99998;background:rgba(15,23,42,.58);display:flex;align-items:flex-start;justify-content:center;padding:168px 10px calc(env(safe-area-inset-bottom,0px) + 18px);box-sizing:border-box;overflow-y:auto;-webkit-overflow-scrolling:touch;';
     document.body.appendChild(ov);
   }
 
-  ov.innerHTML=`<div style="width:min(780px,96vw);max-height:92vh;overflow:auto;background:#fff;border-radius:16px;box-shadow:0 20px 60px rgba(0,0,0,.25);padding:20px">
+  ov.innerHTML=`<div style="box-sizing:border-box;width:min(780px,96vw);max-height:calc(100dvh - 190px - env(safe-area-inset-bottom,0px));overflow-y:auto;-webkit-overflow-scrolling:touch;background:#fff;border-radius:16px;box-shadow:0 20px 60px rgba(0,0,0,.25);padding:20px;margin:0 auto">
     <div style="display:flex;justify-content:space-between;gap:12px;align-items:start;border-bottom:1px solid #e5e7eb;padding-bottom:12px;margin-bottom:14px">
       <div><div style="font-size:19px;font-weight:900;color:#0c4e91">Relatório de Serviço</div>
       <div style="font-size:13px;color:#667085;margin-top:3px">${esc(c.cliente||'')} • ${esc(data||'')}</div></div>
@@ -13089,14 +13185,14 @@ function nrOpenRelatorioMensal(clienteMensalNumero,data){
       <input id="nrRelatorioFotosAntes" type="file" accept="image/*" multiple style="display:none">
       <button type="button" id="nrRelatorioCarregarAntes" class="btn secondary" style="width:100%">📷 CARREGAR FOTOS ANTES</button>
       <div id="nrRelatorioInfoAntes" style="font-size:12px;color:#667085;margin-top:6px">Nenhuma foto carregada.</div>
-      <div style="margin-top:12px">${nrFotosRelatorioHTML(fotosAntes,'Antes')}</div>
+      <div style="margin-top:12px">${nrFotosRelatorioHTML(fotosAntes,'Antes',{editavel:true})}</div>
     </div>
     <div style="margin-top:16px;padding:14px;border:1px solid #e4e7ec;border-radius:12px">
       <b>Fotos depois do serviço</b><div style="font-size:12px;color:#667085;margin:4px 0 10px">Adicione quantas fotos forem necessárias.</div>
       <input id="nrRelatorioFotosDepois" type="file" accept="image/*" multiple style="display:none">
       <button type="button" id="nrRelatorioCarregarDepois" class="btn secondary" style="width:100%">📷 CARREGAR FOTOS DEPOIS</button>
       <div id="nrRelatorioInfoDepois" style="font-size:12px;color:#667085;margin-top:6px">Nenhuma foto carregada.</div>
-      <div style="margin-top:12px">${nrFotosRelatorioHTML(fotosDepois,'Depois')}</div>
+      <div style="margin-top:12px">${nrFotosRelatorioHTML(fotosDepois,'Depois',{editavel:true})}</div>
     </div>
     <div id="nrRelatorioProgresso" style="display:none;margin-top:12px;padding:10px;border-radius:10px;background:#f2f4f7;font-size:13px;color:#344054"></div>
     <div style="display:flex;justify-content:flex-end;gap:8px;flex-wrap:wrap;margin-top:18px">
@@ -13119,6 +13215,16 @@ function nrOpenRelatorioMensal(clienteMensalNumero,data){
   document.getElementById('nrRelatorioCarregarDepois').onclick=()=>depoisEl.click();
   antesEl.onchange=()=>{const n=antesEl.files?.length||0;document.getElementById('nrRelatorioInfoAntes').textContent=n?n+' foto(s) carregada(s), aguardando envio.':'Nenhuma foto carregada.';nrMensalFotosEnviadas=false};
   depoisEl.onchange=()=>{const n=depoisEl.files?.length||0;document.getElementById('nrRelatorioInfoDepois').textContent=n?n+' foto(s) carregada(s), aguardando envio.':'Nenhuma foto carregada.';nrMensalFotosEnviadas=false};
+  const ligarControlesFotos=(tipo)=>{
+    ov.querySelectorAll('[data-nr-foto-rel-salvar]').forEach(btn=>{
+      const i=Number(btn.dataset.nrFotoRelSalvar), el=ov.querySelector(`[data-nr-foto-rel-desc="${i}"]`); if(!el)return;
+      btn.onclick=async()=>{const fotos=nrFotosDoRelatorio(clienteMensalNumero,data,tipo),item=fotos[i];if(!item){toastMsg('Foto não encontrada. Atualize o relatório.');return}btn.disabled=true;const txt=btn.textContent;btn.textContent='Salvando...';try{await nrSalvarDescricaoFotoRelatorio(item,el.value);btn.textContent='✓ Salva';toastMsg('Descrição da foto salva.')}catch(err){console.error(err);btn.textContent=txt;toastMsg('Não foi possível salvar a descrição: '+(err?.message||err))}finally{btn.disabled=false}};
+    });
+    ov.querySelectorAll('[data-nr-foto-rel-remover]').forEach(btn=>{
+      const i=Number(btn.dataset.nrFotoRelRemover);btn.onclick=async()=>{const fotos=nrFotosDoRelatorio(clienteMensalNumero,data,tipo),item=fotos[i];if(!item)return;btn.disabled=true;try{const ok=await nrRemoverFotoRelatorioMensal(item);if(ok){toastMsg('Foto removida.');nrOpenRelatorioMensal(clienteMensalNumero,data)}}catch(err){console.error(err);btn.disabled=false;toastMsg('Não foi possível remover a foto: '+(err?.message||err))}};
+    });
+  };
+  ligarControlesFotos('antes'); ligarControlesFotos('depois');
   document.getElementById('nrRelatorioMensalEnviarFotos').onclick=async()=>{
     const a=Array.from(antesEl.files||[]), d=Array.from(depoisEl.files||[]);
     if(!a.length&&!d.length){toastMsg('Primeiro carregue pelo menos uma foto.');return}
@@ -15566,9 +15672,9 @@ function nrV210RegistroDoTitular(r,titularNumero,tipo){
   if(!r||!tn)return false;
   const campos=['cliente_numero','cliente_mensal_numero','titular_numero','numero_cliente','cliente_titular_numero'];
   for(const c of campos){ if(String(r[c]||'').trim()===tn)return true; }
-  // V210: associação já confirmada no Supabase: Termo 1001 pertence à Cláudia 1005.
-  // O fallback é estrito e não autoriza qualquer outro termo/cliente.
-  if(tipo==='termo' && tn==='1005' && String(r.numero||'').trim()==='1001')return true;
+  // Associação confirmada no Supabase: TER-800000 pertence à titular Claudia, número 1005.
+  // O campo numero do termo guarda o identificador do contrato; não é 1001.
+  if(tipo==='termo' && tn==='1005' && String(r.numero||'').trim().toUpperCase()==='TER-800000')return true;
   return false;
 }
 /*
@@ -15728,15 +15834,20 @@ async function nrV206AbrirPlanoVinculado(){
   const x=nrV206ContextoVinculado();
   if(!x){toastMsg('Vínculo mensal não encontrado.');return;}
   try{await nrSincronizarModuloDoSupabase('termos_servico',{forcar:true});}catch(e){console.warn('Sincronização termo vinculado:',e);}
-  const numero=String(x.titularNumero||'').trim();
-  const codigo=String(x.titularCodigo||x.titular?.codigo_cliente||'').trim().toUpperCase();
-  const nome=norm(x.titular?.empresa_nome||x.v?.cliente_nome||'');
-  const termos=(db.termos_servico||[]).filter(r=>{
-    const rc=String(r.codigo_cliente||'').trim().toUpperCase();
-    const rn=String(r.cliente_numero||r.cliente_mensal_numero||r.titular_numero||r.numero_cliente||r.cliente_titular_numero||'').trim();
-    const rnome=norm(r.cliente||r.cliente_nome||r.empresa_nome||r.contratante||'');
-    return !!((codigo&&rc===codigo)||(numero&&rn===numero)||(nome&&rnome===nome)||nrV210RegistroDoTitular(r,numero,'termo'));
-  });const termo=termos[0]||{};const titular=x.v.cliente_nome||x.titular?.empresa_nome||termo.cliente||'';const vigencia=[termo.vigencia_inicio,termo.vigencia_fim].filter(Boolean).join(' a ')||'—';const horario=[termo.hora_entrada,termo.hora_saida].filter(Boolean).join('–')||'—';const frequencia=termo.visitas||String(termo.dias_semana||'').replace(/\|/g,', ')||'—';let html='<div class="nr-list-item" style="padding:12px;border:1px solid #dbe3eb;border-radius:12px;margin-bottom:10px"><b>Meu Plano Mensal</b><div style="margin-top:8px"><b>Titular:</b> '+esc(titular)+'</div><div><b>Vigência:</b> '+esc(vigencia)+'</div><div><b>Horário:</b> '+esc(horario)+'</div><div><b>Frequência:</b> '+esc(frequencia)+'</div></div>';html+=termos.length?termos.map(r=>{const i=(db.termos_servico||[]).indexOf(r);return '<div class="nr-list-item" style="padding:12px;border:1px solid #dbe3eb;border-radius:12px;margin-bottom:10px"><b>Termo de Serviço nº '+esc(r.numero||'')+'</b><div style="margin:4px 0 10px">'+esc(r.tipo_servico||'')+'</div><button class="btn secondary" onclick="clientViewTermo('+i+')">Visualizar Termo</button></div>'}).join(''):'<div class="empty">Nenhum termo disponível.</div>';nrV206Box('MEU PLANO MENSAL',html);
+  const numero=String(x.titularNumero||x.v?.cliente_numero||x.v?.titular_numero||'').trim();
+  const codigo=String(x.titularCodigo||x.titular?.codigo_cliente||x.v?.titular_codigo_cliente||x.v?.codigo_cliente||'').trim().toUpperCase();
+  const nome=norm(x.titular?.empresa_nome||x.titular?.nome||x.v?.cliente_nome||x.v?.titular_nome||'');
+  const contrato=String(x.v?.contrato_numero||'').trim().toUpperCase();
+  const todosTermos=Array.isArray(db.termos_servico)?db.termos_servico:[];
+  // Primeiro prioriza o termo da titular pelo número/código/nome exatos; também reconhece o número do contrato do vínculo (ex.: TER-800000).
+  const termosTitular=todosTermos.filter(r=>{
+    const codigos=[r.codigo_cliente,r.titular_codigo_cliente,r.cliente_codigo_cliente,r.codigo_cliente_titular,r.codigo_cliente_contratante].map(v=>String(v||'').trim().toUpperCase()).filter(Boolean);
+    const numeros=[r.cliente_numero,r.cliente_mensal_numero,r.titular_numero,r.numero_cliente,r.cliente_titular_numero,r.contratante_numero,r.numero_titular].map(v=>String(v||'').trim()).filter(Boolean);
+    const nomes=[r.cliente,r.cliente_nome,r.empresa_nome,r.contratante,r.titular_nome].map(v=>norm(v||'')).filter(Boolean);
+    const contratoRegistro=String(r.contrato_numero||r.numero_contrato||r.termo_contrato||r.numero||'').trim().toUpperCase();
+    return !!((codigo&&codigos.includes(codigo))||(numero&&numeros.includes(numero))||(nome&&nomes.includes(nome))||(contrato&&contratoRegistro===contrato)||nrV210RegistroDoTitular(r,numero,'termo'));
+  });
+  const termos=termosTitular;const termo=termos[0]||{};const titular=x.titular?.empresa_nome||x.titular?.nome||x.v?.cliente_nome||x.v?.titular_nome||termo.cliente||termo.cliente_nome||'';const vigencia=[termo.vigencia_inicio,termo.vigencia_fim].filter(Boolean).join(' a ')||'—';const horario=[termo.hora_entrada,termo.hora_saida].filter(Boolean).join('–')||'—';const frequencia=termo.visitas||String(termo.dias_semana||'').replace(/\|/g,', ')||'—';let html='<div class="nr-list-item" style="padding:12px;border:1px solid #dbe3eb;border-radius:12px;margin-bottom:10px"><b>Meu Plano Mensal</b><div style="margin-top:8px"><b>Titular:</b> '+esc(titular)+'</div><div><b>Vigência:</b> '+esc(vigencia)+'</div><div><b>Horário:</b> '+esc(horario)+'</div><div><b>Frequência:</b> '+esc(frequencia)+'</div></div>';html+=termos.length?termos.map(r=>{const i=(db.termos_servico||[]).indexOf(r);return '<div class="nr-list-item" style="padding:12px;border:1px solid #dbe3eb;border-radius:12px;margin-bottom:10px"><b>Termo de Serviço nº '+esc(r.numero||'')+'</b><div style="margin:4px 0 10px">'+esc(r.tipo_servico||'')+'</div><button class="btn secondary" onclick="clientViewTermo('+i+')">Visualizar Termo</button></div>'}).join(''):'<div class="empty">Nenhum termo disponível.</div>';nrV206Box('MEU PLANO MENSAL',html);
 }
 
 function clientPortal(){
@@ -15827,7 +15938,7 @@ function clientPortal(){
       <button type="button" class="btn secondary" onclick="openClientPasswordForm()">🔐 Alterar minha senha</button>
     </div>
 
-    <div class="panel nr-client-summary">
+    <div class="panel nr-client-summary ${nrVinculoMensal?'nr-linked-monthly-summary':''}">
       <div class="nr-status-identifiers">
         <button type="button" class="nr-status-id ${d.orcs.length?'has-alert':''}" onclick="nrClienteDetalhe('orcamentos')">
           <strong>Orçamentos</strong><span class="nr-status-count">${d.orcs.length}</span>
@@ -15841,23 +15952,22 @@ function clientPortal(){
         <button type="button" class="nr-status-id ${docs?'has-alert':''}" onclick="nrClienteDetalhe('documentos')">
           <strong>Faturas / Recibos</strong><span class="nr-status-count">${docs}</span>
         </button>
-        ${isMonthly?`${nrVinculoMensal?'<div class="nr-v203-mensal-label">CLIENTE MENSAL VINCULADO</div>':(d.a?.linkedMonthlyOwner?'<div class="nr-v203-mensal-label">CLIENTE MENSAL VINCULADO</div>':'<div class="nr-v203-mensal-label">MENSAL</div>')}<button type="button" class="nr-status-id ${(isMonthly||termos)?'has-alert':''}" onclick="${nrVinculoMensal?'nrV206AbrirPlanoVinculado()':"nrClienteDetalhe('mensal')"}">
-          <strong>Meu Plano Mensal</strong><span class="nr-status-count">${(isMonthly?1:0)+termos}</span>
-        </button>
-        <button type="button" class="nr-status-id ${visitas?'has-alert':''}" onclick="${nrVinculoMensal?'nrV206AbrirVisitasVinculadas()':"nrClienteDetalhe('visitas')"}">
-          <strong>VISITAS</strong><span class="nr-status-count">${visitas}</span>
-        </button>`:''}
       </div>
       <div id="nrClientDetail" class="nr-client-detail" data-tipo="" style="display:none"></div>
     </div>
-    ${isMonthly?`<section id="nrCronogramaClienteCard" class="panel" style="margin-top:14px;padding:16px;border:1px solid #dce4ed;border-radius:22px;background:#fff;box-shadow:0 6px 20px rgba(15,23,42,.06)">
+    ${isMonthly && nrVinculoMensal?`<div class="nr-v203-mensal-label" style="margin:16px 0 8px;padding:10px 14px;border-top:3px solid #dce8f3;color:#245783;font-weight:800;font-size:16px">CLIENTE MENSAL VINCULADO</div>`:''}
+    ${isMonthly?`<section id="nrPlanoMensalClienteCard" class="panel" style="box-sizing:border-box;position:relative;display:block;width:100%;min-width:0;overflow:hidden;margin-top:14px;padding:16px;border:1px solid #dce4ed;border-radius:22px;background:#fff;box-shadow:0 6px 20px rgba(15,23,42,.06)"><div style="display:flex;align-items:flex-start;gap:12px;min-width:0;max-width:100%;box-sizing:border-box"><span style="display:block;flex:0 0 5px;width:5px;height:40px;border-radius:6px;background:#28639a"></span><div style="min-width:0;flex:1;overflow-wrap:anywhere"><strong style="display:block;font-size:20px;line-height:1.25;color:#172033">Meu Plano Mensal</strong><div style="font-size:15px;color:#687384;margin-top:4px">Consulta dos dados do seu plano mensal.</div></div></div><div id="nrPlanoMensalContador" style="margin-top:14px;padding:10px 14px;border-radius:999px;background:#eaf2fb;color:#245f96;font-weight:800;font-size:16px">${termos} registro(s)</div><div id="nrPlanoMensalDetalhes" style="margin-top:14px;border-top:1px solid #dce3eb;padding-top:12px;color:#596575;font-size:14px">Carregando dados do plano...</div><button type="button" class="btn secondary" style="margin-top:12px" onclick="window.nrV307VisualizarTermo&&window.nrV307VisualizarTermo()">Visualizar termo</button></section>
+    ${isMonthly?`<section id="nrCronogramaClienteCard" class="panel" style="box-sizing:border-box;position:relative;display:block;width:100%;min-width:0;overflow:hidden;margin-top:14px;padding:16px;border:1px solid #dce4ed;border-radius:22px;background:#fff;box-shadow:0 6px 20px rgba(15,23,42,.06)">
       <div style="display:flex;align-items:flex-start;gap:12px"><span style="display:block;flex:0 0 5px;width:5px;height:40px;border-radius:6px;background:#28639a"></span><div style="min-width:0;flex:1"><strong style="display:block;font-size:20px;line-height:1.25;color:#172033">Cronograma de Serviços</strong><div style="font-size:15px;color:#687384;margin-top:4px">Consulta dos serviços programados.</div></div></div>
       <div style="margin-top:14px;padding:10px 14px;border-radius:999px;background:#eaf2fb;color:#245f96;font-weight:800;font-size:16px">${cronogramasCliente} registro(s)</div>
       <div style="border-top:1px solid #dce3eb;margin:14px 0 0;padding-top:12px">${(()=>{const rr=nrVinculoMensal?nrCronosVinculados:nrCronosOwner;return rr.length?rr.slice(0,8).map(r=>`<div style="padding:10px 0;border-bottom:1px solid #e5eaf0"><strong style="display:block;color:#172033;font-size:15px">${esc(r.servico||r.titulo||'Serviço')}</strong>${r.descricao?`<div style="font-size:14px;color:#687384;margin-top:4px">${esc(r.descricao)}</div>`:''}<div style="font-size:13px;color:#596575;margin-top:5px">Data: ${esc(r.proxima_execucao||r.data_primeira||r.data||'Sem data')} · Status: ${esc(r.status||'Programado')}</div></div>`).join(''):'<div style="padding:18px 0;text-align:center;color:#687384">Nenhum serviço no cronograma.</div>'})()}</div>
-      <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:12px"><button type="button" class="btn secondary" onclick="${nrVinculoMensal?'nrV206AbrirCronogramaVinculado()':'nrClienteCronogramaAbrir()'}">Abrir cronograma</button><button type="button" class="btn secondary" onclick="${nrVinculoMensal?'nrV206AbrirCronogramaVinculado()':'nrClienteCronogramaAbrir()'}">↻ Atualizar lista</button><button type="button" class="btn primary" onclick="${nrVinculoMensal?'nrV206AbrirCronogramaVinculado()':'nrClienteCronogramaNovo()'}">+ Acrescentar serviço</button></div>
+      <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:12px"><button type="button" class="btn secondary" onclick="${nrVinculoMensal?'nrV206AbrirCronogramaVinculado()':'nrClienteCronogramaAbrir()'}">Abrir cronograma</button><button type="button" class="btn secondary" onclick="${nrVinculoMensal?'nrV206AbrirCronogramaVinculado()':'nrClienteCronogramaAbrir()'}">↻ Atualizar lista</button><button type="button" class="btn primary" onclick="nrClienteCronogramaNovo()">+ Acrescentar serviço</button></div>
     </section>`:''}
-    ${isMonthly?`<section id="nrEmergenciaClienteCard" class="panel" style="margin-top:14px;padding:16px;border:1px solid #dce4ed;border-radius:22px;background:#fff;box-shadow:0 6px 20px rgba(15,23,42,.06)"><div style="display:flex;align-items:flex-start;gap:12px"><span style="display:block;flex:0 0 5px;width:5px;height:40px;border-radius:6px;background:#e53e55"></span><div style="min-width:0;flex:1"><strong style="display:block;font-size:20px;line-height:1.25;color:#172033">Atendimento de Emergência</strong><div style="font-size:15px;color:#687384;margin-top:4px">Consulta de atendimentos registrados.</div></div></div><div style="margin-top:14px;padding:10px 14px;border-radius:999px;background:#eaf2fb;color:#245f96;font-weight:800;font-size:16px" id="nrEmergenciaContador">Carregando...</div><div style="border-top:1px solid #dce3eb;margin:14px 0 0;padding-top:12px" id="nrEmergenciaHistoricoCliente">Carregando atendimentos...</div></section>`:''}
+    <section id="nrVisitasClienteCard" class="panel" style="box-sizing:border-box;position:relative;display:block;width:100%;min-width:0;overflow:hidden;margin-top:14px;padding:16px;border:1px solid #dce4ed;border-radius:22px;background:#fff;box-shadow:0 6px 20px rgba(15,23,42,.06)"><div style="display:flex;align-items:flex-start;gap:12px"><span style="display:block;flex:0 0 5px;width:5px;height:40px;border-radius:6px;background:#28639a"></span><div style="min-width:0;flex:1"><strong style="display:block;font-size:20px;line-height:1.25;color:#172033">Visitas</strong><div style="font-size:15px;color:#687384;margin-top:4px">Consulta das visitas programadas.</div></div></div><div style="margin-top:14px;padding:10px 14px;border-radius:999px;background:#eaf2fb;color:#245f96;font-weight:800;font-size:16px">${visitas} registro(s)</div><div style="margin-top:14px;border-top:1px solid #dce3eb;padding-top:12px">${(()=>{const rs=nrVinculoMensal?nrVisitasVinculadas:nrVisitasOwner;return rs.length?rs.slice(0,3).map(r=>`<div style="padding:8px 0;border-bottom:1px solid #e5eaf0;font-size:14px"><b>${esc(r.servico||r.titulo||r.tipo||'Visita')}</b><div style="color:#687384;margin-top:3px">Data: ${esc(r.data_visita||r.data||r.data_ponto||r.created_at||'Não informada')} · Status: ${esc(r.status||'Registrada')}</div>${r.observacao||r.observacoes?`<div style="color:#687384;margin-top:3px">${esc(r.observacao||r.observacoes)}</div>`:''}</div>`).join(''):'<div style="color:#687384;font-size:14px;margin-bottom:12px">Nenhuma visita registrada até o momento.</div>'})()}<button type="button" class="btn secondary" style="margin-top:12px" onclick="${nrVinculoMensal?'nrV206AbrirVisitasVinculadas()':"nrClienteDetalhe('visitas')"}">Abrir visitas</button></div></section>
+    <section id="nrPontoClienteCard" class="panel" style="box-sizing:border-box;position:relative;display:block;width:100%;min-width:0;overflow:hidden;margin-top:14px;padding:16px;border:1px solid #dce4ed;border-radius:22px;background:#fff;box-shadow:0 6px 20px rgba(15,23,42,.06)"><div style="display:flex;align-items:flex-start;gap:12px"><span style="display:block;flex:0 0 5px;width:5px;height:40px;border-radius:6px;background:#28639a"></span><div style="min-width:0;flex:1"><strong style="display:block;font-size:20px;line-height:1.25;color:#172033">Ponto</strong><div style="font-size:15px;color:#687384;margin-top:4px">Consulta dos registros de ponto.</div></div></div><div style="margin-top:14px;padding:10px 14px;border-radius:999px;background:#eaf2fb;color:#245f96;font-weight:800;font-size:16px" id="nrPontoClienteContador">${nrVinculoMensal?(window.nrPontoVinculadoCount||0):((d.ponto||[]).length)} registro(s)</div><div style="margin-top:14px;border-top:1px solid #dce3eb;padding-top:12px">${(()=>{const rs=nrVinculoMensal?(Array.isArray(window.nrPontoVinculadoRows)?window.nrPontoVinculadoRows:[]):(Array.isArray(d.ponto)?d.ponto:[]);return rs.length?rs.slice(0,3).map(r=>`<div style="padding:8px 0;border-bottom:1px solid #e5eaf0;font-size:14px"><b>${esc(r.data||r.data_ponto||r.data_registro||r.created_at||'Registro de ponto')}</b><div style="color:#687384;margin-top:3px">${esc(r.hora_entrada||r.entrada||'')} ${r.hora_saida||r.saida?'– '+esc(r.hora_saida||r.saida):''}</div>${r.status?`<div style="color:#687384;margin-top:3px">Status: ${esc(r.status)}</div>`:''}</div>`).join(''):'<div style="color:#687384;font-size:14px;margin-bottom:12px">Nenhum registro de ponto disponível.</div>'})()}<button type="button" class="btn secondary" style="margin-top:12px" onclick="${nrVinculoMensal?'nrV206AbrirPontoVinculado()':"nrClienteDetalhe('ponto')"}">Abrir ponto</button></div></section>`:''}    ${isMonthly?`<section id="nrEmergenciaClienteCard" class="panel" style="box-sizing:border-box;position:relative;display:block;width:100%;min-width:0;overflow:hidden;margin-top:14px;padding:16px;border:1px solid #dce4ed;border-radius:22px;background:#fff;box-shadow:0 6px 20px rgba(15,23,42,.06)"><div style="display:flex;align-items:flex-start;gap:12px"><span style="display:block;flex:0 0 5px;width:5px;height:40px;border-radius:6px;background:#e53e55"></span><div style="min-width:0;flex:1"><strong style="display:block;font-size:20px;line-height:1.25;color:#172033">Atendimento de Emergência</strong><div style="font-size:15px;color:#687384;margin-top:4px">Consulta de atendimentos registrados.</div></div></div><div style="margin-top:14px;padding:10px 14px;border-radius:999px;background:#eaf2fb;color:#245f96;font-weight:800;font-size:16px" id="nrEmergenciaContador">Carregando...</div><div style="border-top:1px solid #dce3eb;margin:14px 0 0;padding-top:12px" id="nrEmergenciaHistoricoCliente">Carregando atendimentos...</div></section>`:''}
+
   </div>`;
+  if(isMonthly && typeof window.nrV307CarregarPlanoDentroCard==='function') setTimeout(()=>window.nrV307CarregarPlanoDentroCard().catch(e=>console.warn('Falha ao carregar plano dentro do card',e)),0);
   nrStartClientTravelPoll(d);
   // Atualiza o card de emergência após cada renderização do portal, sem depender apenas do observer.
   if(typeof window.nrAtualizarCardEmergenciaCliente==='function') setTimeout(()=>window.nrAtualizarCardEmergenciaCliente().catch(e=>console.warn('[N Resolve] Falha ao atualizar card de emergência',e)),0);
@@ -15948,10 +16058,44 @@ function nrPrepararFormCronogramaCliente(dados){
   const pick=document.querySelector('#mbody .clientpick');
   if(pick)pick.style.display='none';
 }
-function nrClienteCronogramaNovo(){
-  const dados=nrDadosClienteCronograma(); if(!dados)return;
+function nrClienteCronogramaNovoBase(){
+  const dados=nrDadosClienteCronograma();
+  if(!dados){
+    toastMsg('Não foi possível identificar o cliente e o vínculo para solicitar o serviço.');
+    return;
+  }
+  /* Fecha a tela expandida do cronograma antes de abrir o formulário real.
+     A tela expandida tinha z-index maior que #modal e deixava só o fundo escuro visível. */
+  document.querySelectorAll('.nr-crono-tela-overlay').forEach(el=>el.remove());
+  document.body.classList.remove('nr-crono-tela-aberta');
+  document.body.style.removeProperty('overflow');
   openForm('cronograma_mensal');
-  setTimeout(()=>nrPrepararFormCronogramaCliente(dados),60);
+  const abrirModal=()=>{
+    const modalEl=document.getElementById('modal');
+    const card=modalEl&&modalEl.querySelector('.modalcard');
+    if(!modalEl||!card)return;
+    if(modalEl.parentElement!==document.body)document.body.appendChild(modalEl);
+    modalEl.classList.remove('hidden');
+    modalEl.style.setProperty('display','flex','important');
+    modalEl.style.setProperty('position','fixed','important');
+    modalEl.style.setProperty('inset','0','important');
+    modalEl.style.setProperty('z-index','2147483647','important');
+    modalEl.style.setProperty('align-items','center','important');
+    modalEl.style.setProperty('justify-content','center','important');
+    modalEl.style.setProperty('overflow-y','auto','important');
+    card.style.setProperty('position','relative','important');
+    card.style.setProperty('z-index','2147483647','important');
+    card.style.setProperty('display','block','important');
+    card.style.setProperty('visibility','visible','important');
+    card.style.setProperty('opacity','1','important');
+    card.style.setProperty('max-height','calc(100dvh - 24px)','important');
+    card.style.setProperty('overflow-y','auto','important');
+    nrPrepararFormCronogramaCliente(dados);
+    const body=document.getElementById('mbody');
+    if(body){body.style.setProperty('display','block','important');body.style.setProperty('visibility','visible','important');body.style.setProperty('opacity','1','important');}
+  };
+  setTimeout(abrirModal,50);
+  setTimeout(abrirModal,220);
 }
 function nrClienteCronogramaEditar(i){
   const r=(db.cronograma_mensal||[])[i]; if(!r)return;
@@ -15993,11 +16137,48 @@ function saveClientPassword(){
 
 function clientMonthlyContractSection(d){
   const rows=d.mensais||[];
-  const termos=(d.termos||[]).map(x=>x&&x.r?x.r:x).filter(Boolean);
-  const termo=termos[0]||null;
+  let termos=(d.termos||[]).map(x=>x&&x.r?x.r:x).filter(Boolean);
   const r=(rows[0]&&rows[0].r)||rows[0]||{};
 
-  if(!termo && !rows.length)return '<div class="client-empty">Plano mensal não encontrado.</div>';
+  /* Busca de segurança na lista sincronizada: alguns perfis recebem o cliente,
+     mas não recebem os termos pré-filtrados em d.termos. Prioriza codigo_cliente. */
+  if(!termos.length){
+    try{
+      const norm=v=>String(v??'').trim().toUpperCase();
+      const atual=d.c||{};
+      let codigos=[atual.codigo_cliente].filter(Boolean);
+      let numeros=[atual.numero].filter(Boolean).map(String);
+      let nomes=[atual.empresa_nome,atual.nome,d.a?.user?.nome].filter(Boolean).map(v=>String(v).trim().toUpperCase());
+      try{
+        const ctx=typeof nrV206ContextoVinculado==='function'?nrV206ContextoVinculado():null;
+        if(ctx){
+          if(ctx.titularCodigo)codigos.push(ctx.titularCodigo);
+          if(ctx.titularNumero)numeros.push(String(ctx.titularNumero));
+          if(ctx.titular?.codigo_cliente)codigos.push(ctx.titular.codigo_cliente);
+          if(ctx.titular?.numero)numeros.push(String(ctx.titular.numero));
+          if(ctx.titular?.empresa_nome)nomes.push(String(ctx.titular.empresa_nome).trim().toUpperCase());
+        }
+      }catch(_){}
+      codigos=[...new Set(codigos.map(norm).filter(Boolean))];
+      numeros=[...new Set(numeros.map(v=>String(v).trim()).filter(Boolean))];
+      nomes=[...new Set(nomes.filter(Boolean))];
+      const todos=(typeof db!=='undefined'&&Array.isArray(db.termos_servico))?db.termos_servico:[];
+      let encontrados=todos.filter(t=>[
+        t.codigo_cliente,t.titular_codigo_cliente,t.cliente_codigo_cliente,t.codigo_cliente_titular,
+        t.codigo_cliente_contratante,t.codigo_cliente_titular_mensal,t.codigo_cliente_vinculado
+      ].some(v=>codigos.includes(norm(v))));
+      if(!encontrados.length)encontrados=todos.filter(t=>[
+        t.cliente_numero,t.cliente_mensal_numero,t.titular_numero,t.numero_cliente,
+        t.cliente_titular_numero,t.contratante_numero,t.numero_titular
+      ].some(v=>numeros.includes(String(v??'').trim())));
+      if(!encontrados.length)encontrados=todos.filter(t=>[
+        t.cliente,t.cliente_nome,t.empresa_nome,t.contratante,t.nome_cliente,t.titular_nome
+      ].some(v=>nomes.includes(String(v??'').trim().toUpperCase())));
+      termos=encontrados;
+    }catch(e){console.warn('Busca alternativa do plano mensal:',e)}
+  }
+  const termo=termos[0]||null;
+  if(!termo && !rows.length)return '<div class="client-empty">Não foi possível carregar os dados do plano mensal. Verifique se o termo está vinculado ao código do cliente.</div>';
 
   const titular=(termo&&termo.cliente)||r.cliente||r.empresa_nome||d.c?.empresa_nome||d.a?.user?.nome||'';
   const vigencia=termo?[termo.vigencia_inicio,termo.vigencia_fim].filter(Boolean).join(' a '):[r.vigencia_inicio,r.vigencia_fim].filter(Boolean).join(' a ');
@@ -20760,10 +20941,7 @@ body table.nr-standard-mobile-table td button,body table.nr-standard-mobile-tabl
     requestAnimationFrame(()=>nrPrepararFormCronogramaCliente(dados));
     setTimeout(()=>nrPrepararFormCronogramaCliente(dados),120);
   };
-  window.nrClienteCronogramaNovo=function(){
-    const dados=nrDadosClienteCronograma(); if(!dados)return;
-    openForm('cronograma_mensal'); nrPrepararFormCronogramaCliente(dados);
-  };
+  window.nrClienteCronogramaNovo=function(){ return nrClienteCronogramaNovoBase(); };
   window.nrClienteNovoCronograma=function(clienteNumero,clienteNome){
     db.cronograma_mensal=db.cronograma_mensal||[]; openForm('cronograma_mensal'); nrCronogramaPrepararClienteAutomatico(clienteNumero,clienteNome);
   };
@@ -21203,7 +21381,7 @@ body table.nr-standard-mobile-table td button,body table.nr-standard-mobile-tabl
       // V216: termos_servico tem uma única fonte na Área do Cliente: a listagem
       // oficial do Supabase via Quick Responder. Faz a leitura final imediatamente
       // antes da renderização para evitar que um snapshot/cache vazio sobrescreva
-      // o Termo 1001 da titular 1005.
+      // o Termo TER-800000 da titular 1005 / código CLI-6003.
       try{
         if(typeof nrListarSupabaseGeral==='function'){
           const termos=await nrListarSupabaseGeral('termos_servico');
@@ -23912,25 +24090,72 @@ Não remover esta regra em futuras alterações do sistema.
    return getRows();
  }
  function find(rows){
-   // vínculo conhecido e confirmado no Supabase: titular Claudia CLI-6003 / cliente_numero 1005
-   let t=rows.filter(r=>S(r.codigo_cliente).toUpperCase()==='CLI-6003');
-   if(!t.length)t=rows.filter(r=>S(r.cliente_numero)==='1005');
-   if(!t.length)t=rows.filter(r=>S(r.numero)==='TER-800000');
-   if(!t.length)t=rows.filter(r=>S(r.cliente).toLowerCase()==='claudia maria ferreira');
-   t.sort((a,b)=>S(b.criado_em||b.created_at).localeCompare(S(a.criado_em||a.created_at)));
-   return t[0]||null;
+   // V307 FIX: usar primeiro o cliente logado e depois, se existir, o titular do vínculo.
+   // LEMBRETE INTERNO N RESOLVE: documentos novos herdam codigo_cliente (CLI-xxxx);
+   // os vínculos devem priorizar codigo_cliente.
+   const norm=v=>S(v).toUpperCase();
+   const normTxt=v=>S(v).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+   let ctx=null;try{ctx=typeof nrV206ContextoVinculado==='function'?nrV206ContextoVinculado():null}catch(e){}
+   let cd=null;try{cd=typeof clientData==='function'?clientData():null}catch(e){}
+   let access=null;try{access=typeof currentClientAccess==='function'?currentClientAccess():null}catch(e){}
+   const clienteAtual=cd?.c||cd?.cliente||access?.client||{};
+   const titular=ctx?.titular||{};
+   const codigosTitular=[ctx?.titularCodigo,ctx?.titular_codigo_cliente,titular?.codigo_cliente,ctx?.v?.codigo_cliente,ctx?.v?.titular_codigo_cliente,ctx?.v?.codigo_cliente_titular].map(norm).filter(Boolean);
+   const numsTitular=[ctx?.titularNumero,titular?.numero,ctx?.v?.titular_numero,ctx?.v?.cliente_numero].map(S).filter(Boolean);
+   const nomesTitular=[ctx?.titularNome,titular?.empresa_nome,titular?.nome,ctx?.v?.cliente_nome,ctx?.v?.titular_nome].map(normTxt).filter(Boolean);
+   const codigosCliente=[clienteAtual?.codigo_cliente,access?.client?.codigo_cliente].map(norm).filter(Boolean);
+   const numsCliente=[clienteAtual?.numero,access?.client?.numero,cd?.numero].map(S).filter(Boolean);
+   const nomesCliente=[clienteAtual?.empresa_nome,clienteAtual?.nome,access?.client?.empresa_nome,access?.client?.nome,cd?.a?.user?.nome].map(normTxt).filter(Boolean);
+   const vals=(r,keys)=>keys.map(k=>r?.[k]).filter(v=>v!==undefined&&v!==null&&S(v)!=='');
+   const codKeys=['codigo_cliente','titular_codigo_cliente','cliente_codigo_cliente','codigo_cliente_titular','codigo_cliente_contratante','codigo_cliente_titular_mensal','codigo_cliente_vinculado','codigo_cliente_cliente'];
+   const numKeys=['cliente_numero','cliente_mensal_numero','titular_numero','numero_cliente','cliente_titular_numero','contratante_numero','numero_titular','numero_do_cliente'];
+   const nomeKeys=['cliente','cliente_nome','empresa_nome','contratante','nome_cliente','titular_nome'];
+   function byCode(codes){return codes.length?rows.filter(r=>vals(r,codKeys).some(v=>codes.includes(norm(v)))):[]}
+   function byNum(nums){return nums.length?rows.filter(r=>vals(r,numKeys).some(v=>nums.includes(S(v)))):[]}
+   function byName(names){return names.length?rows.filter(r=>vals(r,nomeKeys).some(v=>names.includes(normTxt(v)))):[]}
+   let found=[];
+   // Para o cliente vinculado, o plano pertence ao titular; para o titular, usa os dados logados.
+   if(codigosTitular.length)found=byCode(codigosTitular);
+   if(!found.length&&codigosCliente.length)found=byCode(codigosCliente);
+   if(!found.length&&numsTitular.length)found=byNum(numsTitular);
+   if(!found.length&&numsCliente.length)found=byNum(numsCliente);
+   if(!found.length&&ctx?.titularNumero&&typeof nrV210RegistroDoTitular==='function'){
+     found=rows.filter(r=>{try{return nrV210RegistroDoTitular(r,ctx.titularNumero,'termo')}catch(e){return false}});
+   }
+   if(!found.length&&nomesTitular.length)found=byName(nomesTitular);
+   if(!found.length&&nomesCliente.length)found=byName(nomesCliente);
+   // Se o termo usa apenas o número de cadastro do cliente em coluna legada, conferir também.
+   if(!found.length){
+     const nums=[...numsTitular,...numsCliente];
+     found=rows.filter(r=>nums.some(n=>['cliente_numero','cliente_mensal_numero','titular_numero','numero_cliente','cliente_titular_numero','contratante_numero','numero_titular'].some(k=>S(r?.[k])===n)));
+   }
+   found.sort((a,b)=>S(b.criado_em||b.created_at||b.data).localeCompare(S(a.criado_em||a.created_at||a.data)));
+   return found[0]||null;
  }
+
  function showTerm(t){
    const fields=[['Termo',t.numero],['Titular',t.cliente],['CPF/CNPJ',t.cpf_cnpj],['Endereço',t.endereco],['Objetivo',t.objetivo],['Vigência',[S(t.vigencia_inicio),S(t.vigencia_fim)].filter(Boolean).join(' a ')],['Frequência',t.frequencia||t.visitas||t.dias_semana],['Dias da semana',t.dias_semana],['Horário manhã',t.horario_manha||t.hora_entrada],['Horário tarde',t.horario_tarde||t.hora_saida],['Áreas de serviços',t.areas_servicos],['Especificação',t.especificacao_servicos],['Materiais',t.materiais],['Pagamento',t.pagamento],['Condição de pagamento',t.condicao_pagamento],['Observação',t.observacao],['Outros',t.outros]].filter(x=>S(x[1]));
    const b=document.createElement('div');b.id='nrV307TermoViewer';b.style.cssText='position:fixed;inset:0;z-index:2147483647;background:#fff;overflow:auto;padding:18px';
    b.innerHTML='<div style="max-width:760px;margin:auto"><div style="display:flex;justify-content:space-between;gap:10px"><h2>TERMO '+E(t.numero)+'</h2><button class="btn secondary" onclick="document.getElementById(\'nrV307TermoViewer\').remove()">Fechar</button></div>'+fields.map(x=>'<div style="padding:12px 0;border-bottom:1px solid #ddd"><b>'+E(x[0])+'</b><div style="white-space:pre-wrap;margin-top:5px">'+E(x[1])+'</div></div>').join('')+'</div>';document.body.appendChild(b);
  }
  window.nrV307VisualizarTermo=function(){const t=find(getRows());if(t)showTerm(t)};
+ window.nrV307CarregarPlanoDentroCard=async function(){
+   const box=document.getElementById('nrPlanoMensalDetalhes'); if(!box)return;
+   box.textContent='Carregando dados do plano...';
+   const rows=await load(); const t=find(rows);
+   const count=document.getElementById('nrPlanoMensalContador');
+   if(count)count.textContent=(t?'1':'0')+' registro(s)';
+   if(!t){box.innerHTML='<div style="color:#687384">Nenhum termo de serviço foi localizado para este cliente. Confira o vínculo do termo no cadastro; não há dados para exibir ainda.</div>';return;}
+   const S0=v=>S(v);
+   const date=v=>{const z=S0(v);if(!z)return '';const m=z.match(/^(\d{4})-(\d{2})-(\d{2})/);return m?m[3]+'/'+m[2]+'/'+m[1]:z;};
+   const fields=[['Termo',t.numero],['Titular',t.cliente||t.cliente_nome||t.empresa_nome],['Vigência',[date(t.vigencia_inicio),date(t.vigencia_fim)].filter(Boolean).join(' a ')],['Frequência',t.frequencia||t.visitas||t.dias_semana],['Horário',[t.horario_manha||t.hora_entrada,t.horario_tarde||t.hora_saida].filter(Boolean).join(' e ')],['Endereço',t.endereco],['Serviços',t.areas_servicos||t.especificacao_servicos],['Pagamento',t.pagamento||t.condicao_pagamento],['Observações',t.observacao||t.outros]].filter(x=>S0(x[1]));
+   box.innerHTML=fields.map(x=>'<div style="padding:7px 0;border-bottom:1px solid #e5eaf0;overflow-wrap:anywhere"><b>'+E(x[0])+':</b> '+E(x[1])+'</div>').join('')||'<div>O termo foi localizado, mas não contém campos detalhados para exibir.</div>';
+ };
  window.nrV206AbrirPlanoVinculado=async function(){
    const rows=await load(),t=find(rows);
    const vig=t?[S(t.vigencia_inicio),S(t.vigencia_fim)].filter(Boolean).join(' a '):'';
    const hor=t?[S(t.horario_manha||t.hora_entrada),S(t.horario_tarde||t.hora_saida)].filter(Boolean).join(' e '):'';
-   const html=t?'<div class="nr-list-item" style="padding:14px;border:1px solid #dbe3eb;border-radius:12px;margin-bottom:10px"><h3>Meu Plano Mensal</h3><div><b>Termo:</b> '+E(t.numero)+'</div><div><b>Titular:</b> '+E(t.cliente||'Claudia Maria Ferreira')+'</div><div><b>Vigência:</b> '+E(vig||'—')+'</div><div><b>Horário:</b> '+E(hor||'—')+'</div><div><b>Frequência:</b> '+E(t.frequencia||t.visitas||t.dias_semana||'—')+'</div><button type="button" class="btn primary" style="margin-top:12px" onclick="nrV307VisualizarTermo()">Visualizar Termo '+E(t.numero)+'</button></div>':'<div class="nr-list-item" style="padding:14px;border:1px solid #dbe3eb;border-radius:12px"><b>Titular:</b> Claudia Maria Ferreira<p>Nenhum termo disponível na lista sincronizada ('+rows.length+' registro(s)).</p><p>Confirme se a Edge Function permite listar a tabela termos_servico para este perfil.</p></div>';
+   const html=t?'<div class="nr-list-item" style="padding:14px;border:1px solid #dbe3eb;border-radius:12px;margin-bottom:10px"><h3>Meu Plano Mensal</h3><div><b>Termo:</b> '+E(t.numero)+'</div><div><b>Titular:</b> '+E(t.cliente||'Claudia Maria Ferreira')+'</div><div><b>Vigência:</b> '+E(vig||'—')+'</div><div><b>Horário:</b> '+E(hor||'—')+'</div><div><b>Frequência:</b> '+E(t.frequencia||t.visitas||t.dias_semana||'—')+'</div><button type="button" class="btn primary" style="margin-top:12px" onclick="nrV307VisualizarTermo()">Visualizar Termo '+E(t.numero)+'</button></div>':'<div class="nr-list-item" style="padding:14px;border:1px solid #dbe3eb;border-radius:12px"><b>Meu Plano Mensal</b><p>Não foi possível localizar um termo de serviço para este cliente.</p><p>Os dados do plano serão exibidos aqui assim que o termo vinculado estiver disponível.</p></div>';
    if(typeof nrV206Box==='function')nrV206Box('MEU PLANO MENSAL',html);else {const h=document.getElementById('nrClientDetail');if(h)h.innerHTML=html}
  };
 })();
@@ -24450,18 +24675,27 @@ header.top > .actions.nr-actions-110{
     return db.atendimentos_emergencia;
   }
   function rowsFor(owner){
-    // Vínculo principal por codigo_cliente; aceita também o termo ativo para
-    // que o cliente vinculado veja os atendimentos do titular do termo.
-    const codigo=String(owner?.codigo||owner?.codigo_cliente||owner?.cliente?.codigo_cliente||owner?.mensal?.codigo_cliente||'').trim().toUpperCase();
-    const numero=String(owner?.clientNum||owner?.cliente_numero||owner?.cliente?.numero||'').trim();
-    const termo=String(owner?.termo?.numero||owner?.termo?.termo_numero||owner?.termo_numero||owner?.mensal?.termo_numero||owner?.mensal?.numero_termo||'').trim().toUpperCase();
-    const nome=String(owner?.cliente?.empresa_nome||owner?.cliente?.cliente||owner?.cliente?.nome||owner?.nome||owner?.cliente_nome||'').trim().toLocaleLowerCase('pt-BR');
+    // O atendimento do cliente mensal vinculado pertence ao termo/titular.
+    // Considera aliases legados sem substituir os dados do cliente logado.
+    const vinculo=(()=>{try{return typeof nrV206ContextoVinculado==='function'?nrV206ContextoVinculado():null}catch(e){return null}})();
+    const codes=[owner?.codigo,owner?.codigo_cliente,owner?.cliente?.codigo_cliente,owner?.mensal?.codigo_cliente,
+      vinculo?.titularCodigo,vinculo?.titular?.codigo_cliente,vinculo?.v?.titular_codigo_cliente,vinculo?.v?.codigo_cliente]
+      .map(v=>String(v||'').trim().toUpperCase()).filter(Boolean);
+    const nums=[owner?.clientNum,owner?.cliente_numero,owner?.cliente?.numero,owner?.mensal?.cliente_numero,
+      vinculo?.titularNumero,vinculo?.titular?.numero,vinculo?.v?.cliente_numero,vinculo?.v?.titular_numero]
+      .map(v=>String(v||'').trim()).filter(Boolean);
+    const termos=[owner?.termo?.numero,owner?.termo?.termo_numero,owner?.termo_numero,owner?.mensal?.termo_numero,owner?.mensal?.numero_termo,
+      vinculo?.v?.termo_numero,vinculo?.v?.numero_termo,vinculo?.v?.contrato_numero]
+      .map(v=>String(v||'').trim().toUpperCase()).filter(Boolean);
+    const nomes=[owner?.cliente?.empresa_nome,owner?.cliente?.cliente,owner?.cliente?.nome,owner?.nome,owner?.cliente_nome,
+      vinculo?.titular?.empresa_nome,vinculo?.titular?.nome,vinculo?.v?.cliente_nome,vinculo?.v?.titular_nome]
+      .map(v=>String(v||'').trim().toLocaleLowerCase('pt-BR')).filter(Boolean);
     const encontrados=(db.atendimentos_emergencia||[]).filter(r=>{
-      const c=String(r.codigo_cliente||'').trim().toUpperCase();
-      const n=String(r.cliente_numero||'').trim();
-      const t=String(r.termo_numero||'').trim().toUpperCase();
-      const rn=String(r.cliente||r.empresa_nome||'').trim().toLocaleLowerCase('pt-BR');
-      return (codigo&&c===codigo)||(numero&&n===numero)||(termo&&t===termo)||(nome&&rn===nome);
+      const rowCodes=['codigo_cliente','titular_codigo_cliente','cliente_codigo_cliente','codigo_cliente_titular','codigo_cliente_contratante','codigo_cliente_titular_mensal','codigo_cliente_vinculado'].map(k=>String(r?.[k]||'').trim().toUpperCase());
+      const rowNums=['cliente_numero','titular_numero','numero_cliente','cliente_titular_numero','contratante_numero','numero_titular'].map(k=>String(r?.[k]||'').trim());
+      const rowTermos=['termo_numero','numero_termo','termo','contrato_numero'].map(k=>String(r?.[k]||'').trim().toUpperCase());
+      const rowNames=['cliente','empresa_nome','cliente_nome','titular_nome','nome_cliente'].map(k=>String(r?.[k]||'').trim().toLocaleLowerCase('pt-BR'));
+      return codes.some(v=>rowCodes.includes(v))||nums.some(v=>rowNums.includes(v))||termos.some(v=>rowTermos.includes(v))||nomes.some(v=>rowNames.includes(v));
     });
     // Alguns carregamentos podem concatenar a mesma linha mais de uma vez.
     // Deduplicar por ID; quando não houver ID, usar uma assinatura dos campos do atendimento.
@@ -24536,7 +24770,22 @@ header.top > .actions.nr-actions-110{
     const form=document.getElementById('nrEmergenciaForm'),sel=form.elements.cliente_ref,hist=document.getElementById('nrEmergenciaHistorico'),novoBtn=document.getElementById('nrEmergenciaNovoBtn');
     novoBtn.addEventListener('click',()=>{form.style.display='block';novoBtn.style.display='none';});
     async function draw(){
-      const n=String(sel.value||'').trim();if(!n){const todos=rowsFor({clientNum:'',codigo:''});hist.innerHTML=`<p style="margin:0 0 10px;color:var(--muted)">Consulta de todos os atendimentos registrados.</p>${rowsHTML((db.atendimentos_emergencia||[]).filter(r=>true).filter((r,i,a)=>{const id=String(r.id||r.uuid||'').trim();const key=id?'id:'+id:'sig:'+ [r.codigo_cliente,r.cliente_numero,r.termo_numero,r.data_atendimento,r.descricao,r.observacoes,r.tecnico,r.valor_adicional,r.status,r.criado_em].map(v=>String(v??'').trim()).join('|');return a.findIndex(x=>{const xid=String(x.id||x.uuid||'').trim();const xkey=xid?'id:'+xid:'sig:'+ [x.codigo_cliente,x.cliente_numero,x.termo_numero,x.data_atendimento,x.descricao,x.observacoes,x.tecnico,x.valor_adicional,x.status,x.criado_em].map(v=>String(v??'').trim()).join('|');return xkey===key})===i}).sort((a,b)=>String(b.data_atendimento||b.criado_em||'').localeCompare(String(a.data_atendimento||a.criado_em||'')))}`;return}
+      const n=String(sel.value||'').trim();
+      if(!n){
+        const all=Array.isArray(db.atendimentos_emergencia)?db.atendimentos_emergencia:[];
+        const seen=new Set();
+        const unique=all.filter(r=>{
+          const id=String(r.id||r.uuid||'').trim();
+          const key=id?'id:'+id:'sig:'+[
+            r.codigo_cliente,r.cliente_numero,r.termo_numero,r.data_atendimento,
+            r.descricao,r.observacoes,r.tecnico,r.valor_adicional,r.status,r.criado_em
+          ].map(v=>String(v??'').trim()).join('|');
+          if(seen.has(key))return false;
+          seen.add(key);return true;
+        }).sort((a,b)=>String(b.data_atendimento||b.criado_em||'').localeCompare(String(a.data_atendimento||a.criado_em||'')));
+        hist.innerHTML='<p style="margin:0 0 10px;color:var(--muted)">Consulta de todos os atendimentos registrados.</p>'+rowsHTML(unique);
+        return;
+      }
       const c=clients.find(x=>String(x.numero)===n)||{};
       const mensal=(db.clientes_mensais||[]).find(x=>String(x.cliente_numero||x.numero_cliente||x.cliente_id||'').trim()===n || (c.codigo_cliente&&normalizaE(x.codigo_cliente)===normalizaE(c.codigo_cliente)) || normalizaE(x.cliente||x.empresa_nome)===normalizaE(c.empresa_nome||c.cliente));
       const nomeCliente=normalizaE(c.empresa_nome||c.cliente||mensal?.cliente||mensal?.empresa_nome||'');
@@ -24576,6 +24825,8 @@ header.top > .actions.nr-actions-110{
     if(!/cliente/i.test(perfilE()))return;
     const d=typeof clientData==='function'?clientData():null;if(!d)return;
     const owner=getOwner();
+    const vinculoAtual=(()=>{try{return typeof nrV206ContextoVinculado==='function'?nrV206ContextoVinculado():null}catch(e){return null}})();
+    if(vinculoAtual){owner.codigo=String(vinculoAtual.titularCodigo||vinculoAtual.titular?.codigo_cliente||owner.codigo||'').trim().toUpperCase();owner.clientNum=String(vinculoAtual.titularNumero||vinculoAtual.titular?.numero||owner.clientNum||'').trim();owner.cliente=vinculoAtual.titular||owner.cliente;owner.termo_numero=String(owner.termo_numero||vinculoAtual.v?.termo_numero||vinculoAtual.v?.numero_termo||vinculoAtual.v?.contrato_numero||'').trim();}
     // Resolve o titular do termo vinculado antes de filtrar o histórico.
     const vinculo=window.nrVinculoMensal||window.nrClienteMensalVinculado||null;
     const vinculoTermo=String(vinculo?.termo_numero||vinculo?.numero_termo||vinculo?.termo?.numero||'').trim().toUpperCase();
@@ -24619,4 +24870,87 @@ header.top > .actions.nr-actions-110{
 })();
 </script>
 
+
+
+<script id="nr-inline-card-details-fix-v1">
+/* N RESOLVE: expandir detalhes dentro do próprio card, sem abrir uma lista/tela separada. */
+(function(){
+  function escInline(v){try{return typeof esc==='function'?esc(String(v??'')):String(v??'').replace(/[&<>\"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','\"':'&quot;',"'":'&#39;'}[c]));}catch(e){return String(v??'')}}
+  function detailBox(cardId, html){
+    const card=document.getElementById(cardId); if(!card)return;
+    let box=card.querySelector('.nr-inline-full-details');
+    if(!box){box=document.createElement('div');box.className='nr-inline-full-details';box.style.cssText='margin-top:14px;padding-top:12px;border-top:1px solid #dce3eb;display:grid;gap:8px;overflow-wrap:anywhere';card.appendChild(box)}
+    box.innerHTML=html;
+    box.scrollIntoView({behavior:'smooth',block:'nearest'});
+  }
+  function ctx(){try{return typeof nrV206ContextoVinculado==='function'?nrV206ContextoVinculado():null}catch(e){return null}}
+  function termsForClient(){
+    const rows=(typeof db!=='undefined'&&Array.isArray(db.termos_servico))?db.termos_servico:((window.db&&Array.isArray(window.db.termos_servico))?window.db.termos_servico:[]);
+    const d=typeof clientData==='function'?clientData():null, c=d?.c||d?.planoCliente||{};
+    const x=ctx();
+    const codes=[c.codigo_cliente,x?.titularCodigo,x?.titular?.codigo_cliente,x?.v?.codigo_cliente].filter(Boolean).map(v=>String(v).trim().toUpperCase());
+    const nums=[c.numero,x?.titularNumero,x?.titular?.numero,x?.v?.numero_cliente].filter(v=>v!==undefined&&v!==null&&String(v).trim()).map(v=>String(v).trim());
+    const names=[c.empresa_nome,c.nome,x?.titular?.empresa_nome,x?.v?.cliente_nome].filter(Boolean).map(v=>String(v).trim().toUpperCase());
+    let found=rows.filter(r=>[r.codigo_cliente,r.titular_codigo_cliente,r.cliente_codigo_cliente,r.codigo_cliente_titular,r.codigo_cliente_contratante,r.codigo_cliente_titular_mensal,r.codigo_cliente_vinculado].some(v=>codes.includes(String(v??'').trim().toUpperCase())));
+    if(!found.length)found=rows.filter(r=>[r.cliente_numero,r.cliente_mensal_numero,r.titular_numero,r.numero_cliente,r.cliente_titular_numero,r.contratante_numero,r.numero_titular].some(v=>nums.includes(String(v??'').trim())));
+    if(!found.length)found=rows.filter(r=>[r.cliente,r.cliente_nome,r.empresa_nome,r.contratante,r.nome_cliente,r.titular_nome].some(v=>names.includes(String(v??'').trim().toUpperCase())));
+    return found;
+  }
+  function renderRows(rows, fields){
+    if(!rows.length)return '<div style="color:#687384">Nenhum registro disponível.</div>';
+    return rows.map((r,i)=>'<div style="padding:10px 0;border-bottom:1px solid #e5eaf0">'+fields.filter(f=>r[f[0]]!==undefined&&r[f[0]]!==null&&String(r[f[0]]).trim()!=='').map(f=>'<div style="padding:2px 0"><b>'+escInline(f[1])+':</b> '+escInline(r[f[0]])+'</div>').join('')+'</div>').join('');
+  }
+  async function syncModule(name){
+    try{if(typeof window.nrSincronizarModuloDoSupabase==='function')await window.nrSincronizarModuloDoSupabase(name,{forcar:true});}catch(err){console.warn('Falha ao sincronizar '+name,err)}
+  }
+  function linkedIdentity(){
+    let x=null;try{x=typeof nrV206ContextoVinculado==='function'?nrV206ContextoVinculado():null}catch(e){}
+    let d=null;try{d=typeof clientData==='function'?clientData():null}catch(e){}
+    const client=d?.c||d?.cliente||window.currentClientAccess?.client||{};
+    const titular=x?.titular||{};
+    const codes=[x?.titularCodigo,titular?.codigo_cliente,x?.v?.titular_codigo_cliente,x?.v?.codigo_cliente,client?.codigo_cliente].filter(Boolean).map(v=>String(v).trim().toUpperCase());
+    const nums=[x?.titularNumero,titular?.numero,x?.v?.cliente_numero,x?.v?.titular_numero,client?.numero].filter(v=>v!==undefined&&v!==null&&String(v).trim()).map(v=>String(v).trim());
+    const names=[x?.titularNome,titular?.empresa_nome,titular?.nome,x?.v?.cliente_nome,client?.empresa_nome,client?.nome].filter(Boolean).map(v=>String(v).trim().toLocaleLowerCase('pt-BR').normalize('NFD').replace(/[\u0300-\u036f]/g,''));
+    return {codes,nums,names,x};
+  }
+  function matchLinked(r,id){
+    const codeKeys=['codigo_cliente','titular_codigo_cliente','cliente_codigo_cliente','codigo_cliente_titular','codigo_cliente_contratante','codigo_cliente_titular_mensal','codigo_cliente_vinculado','codigo_cliente_mensal'];
+    const numKeys=['cliente_numero','cliente_mensal_numero','titular_numero','numero_cliente','cliente_titular_numero','contratante_numero','numero_titular','cliente_id'];
+    const nameKeys=['cliente','cliente_nome','empresa_nome','contratante','nome_cliente','titular_nome'];
+    const norm=v=>String(v??'').trim().toLocaleLowerCase('pt-BR').normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+    if(id.codes.some(c=>codeKeys.some(k=>String(r?.[k]??'').trim().toUpperCase()===c)))return true;
+    if(id.nums.some(n=>numKeys.some(k=>String(r?.[k]??'').trim()===n)))return true;
+    if(id.names.some(n=>nameKeys.some(k=>norm(r?.[k])===n)))return true;
+    try{return !!(id.x?.titularNumero&&typeof nrV210RegistroDoTitular==='function'&&nrV210RegistroDoTitular(r,id.x.titularNumero,'visita'))}catch(e){return false}
+  }
+  document.addEventListener('click',async function(e){
+    const b=e.target.closest('button'); if(!b)return;
+    const action=b.getAttribute('onclick')||'';
+    if(/nrV206AbrirPlanoVinculado|nrClienteDetalhe\(['"]mensal['"]\)/.test(action)){
+      e.preventDefault();e.stopImmediatePropagation();
+      await syncModule('termos_servico');
+      const rows=termsForClient();
+      const fields=[['numero','Número do termo'],['termo_numero','Número do termo'],['cliente','Cliente/Titular'],['cliente_nome','Cliente/Titular'],['vigencia_inicio','Início da vigência'],['vigencia_fim','Fim da vigência'],['frequencia','Frequência'],['visitas','Visitas por mês'],['dias_semana','Dias da semana'],['hora_entrada','Horário de entrada'],['hora_saida','Horário de saída'],['horario_manha','Horário da manhã'],['horario_tarde','Horário da tarde'],['tipo_servico','Tipo de serviço'],['objetivo','Objetivo'],['observacao','Observações'],['pagamento','Pagamento'],['condicao_pagamento','Condição de pagamento']];
+      detailBox('nrPlanoMensalClienteCard',renderRows(rows,fields)); return;
+    }
+    if(/nrV206AbrirVisitasVinculadas|nrClienteDetalhe\(['"]visitas['"]\)/.test(action)){
+      e.preventDefault();e.stopImmediatePropagation();
+      await syncModule('ponto_mensal');
+      const id=linkedIdentity();
+      const rows=(Array.isArray(window.db?.ponto_mensal)?window.db.ponto_mensal:[]).filter(r=>matchLinked(r,id)&&(/visita|servi[cç]o/i.test(String(r.tipo||r.categoria||r.registro_tipo||''))||r.data_visita||r.servico||r.titulo||r.tipo==='visita'));
+      window.nrVisitasVinculadas=rows;
+      detailBox('nrVisitasClienteCard',renderRows(rows,[['servico','Serviço'],['titulo','Título'],['tipo','Tipo'],['data_visita','Data da visita'],['data','Data'],['status','Status'],['observacao','Observação'],['observacoes','Observações'],['relatorio','Relatório']]));return;
+    }
+    if(/nrV206AbrirPontoVinculado|nrClienteDetalhe\(['"]ponto['"]\)/.test(action)){
+      e.preventDefault();e.stopImmediatePropagation();
+      await syncModule('ponto_mensal');
+      const id=linkedIdentity();
+      const rows=(Array.isArray(window.db?.ponto_mensal)?window.db.ponto_mensal:[]).filter(r=>matchLinked(r,id));
+      window.nrPontoVinculadoRows=rows;
+      const counter=document.getElementById('nrPontoClienteContador');if(counter)counter.textContent=rows.length+' registro(s)';
+      detailBox('nrPontoClienteCard',renderRows(rows,[['data','Data'],['data_ponto','Data do ponto'],['data_registro','Data do registro'],['hora_entrada','Entrada'],['entrada','Entrada'],['hora_saida','Saída'],['saida','Saída'],['status','Status'],['observacao','Observação']]));return;
+    }
+  },true);
+})();
+</script>
 </body></html>
